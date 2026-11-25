@@ -20,7 +20,7 @@ Protótipo demonstrativo com mapa de concentração por locais frequentados, pai
 ## Como executar no VS Code
 
 1. Extraia o ZIP.
-2. Abra a pasta `mvp_vigilancia_epidemiologica` no VS Code.
+2. Abra a pasta `VIGILANCIA_EPIDEMIOLOGICO` no VS Code.
 3. Abra o terminal integrado (**Terminal > Novo Terminal**).
 4. Crie um ambiente virtual:
 
