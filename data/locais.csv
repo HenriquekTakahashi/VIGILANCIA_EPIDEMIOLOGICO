@@ -1,0 +1,11 @@
+local_id,nome,tipo,latitude,longitude
+L001,Terminal Central,Terminal de transporte,-23.5218,-46.1874
+L002,Mercado Municipal,Comércio,-23.5200,-46.1860
+L003,Parque Centenário,Parque público,-23.4960,-46.1905
+L004,Shopping de Mogi,Centro comercial,-23.5260,-46.1880
+L005,Escola Municipal A,Escola,-23.5150,-46.1790
+L006,Unidade de Saúde Centro,Unidade de saúde,-23.5228,-46.1830
+L007,Praça do Socorro,Praça pública,-23.5350,-46.1900
+L008,Feira de Jundiapeba,Feira livre,-23.5500,-46.2350
+L009,Academia Bairro Alto,Academia,-23.5050,-46.1700
+L010,Restaurante Popular,Alimentação,-23.5180,-46.1930

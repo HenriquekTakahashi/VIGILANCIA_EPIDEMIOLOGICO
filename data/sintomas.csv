@@ -1,0 +1,456 @@
+paciente_id,sintoma
+P0001,Febre
+P0001,Manchas na pele
+P0001,Dor de cabeça
+P0002,Diarreia
+P0002,Náuseas
+P0002,Vômito
+P0003,Febre
+P0003,Dor de cabeça
+P0004,Febre
+P0004,Manchas na pele
+P0005,Náuseas
+P0005,Dor muscular
+P0006,Febre
+P0006,Dor de cabeça
+P0006,Dor muscular
+P0007,Febre
+P0007,Dor de cabeça
+P0007,Dor muscular
+P0008,Febre
+P0008,Náuseas
+P0008,Dor muscular
+P0009,Febre
+P0009,Manchas na pele
+P0010,Manchas na pele
+P0010,Dor de cabeça
+P0011,Diarreia
+P0011,Náuseas
+P0011,Vômito
+P0012,Febre
+P0012,Manchas na pele
+P0012,Dor de cabeça
+P0013,Dor de garganta
+P0014,Febre
+P0014,Dor muscular
+P0015,Tosse
+P0015,Febre
+P0015,Dor de garganta
+P0016,Febre
+P0017,Febre
+P0017,Manchas na pele
+P0017,Dor de cabeça
+P0018,Náuseas
+P0018,Vômito
+P0019,Febre
+P0019,Náuseas
+P0019,Dor muscular
+P0020,Febre
+P0020,Náuseas
+P0020,Dor muscular
+P0021,Diarreia
+P0021,Náuseas
+P0021,Vômito
+P0022,Febre
+P0022,Manchas na pele
+P0022,Dor de cabeça
+P0023,Febre
+P0023,Dor muscular
+P0024,Tosse
+P0024,Febre
+P0024,Dor de garganta
+P0025,Febre
+P0025,Dor de cabeça
+P0025,Dor muscular
+P0026,Febre
+P0026,Manchas na pele
+P0027,Febre
+P0027,Manchas na pele
+P0027,Dor de cabeça
+P0028,Febre
+P0028,Dor muscular
+P0029,Febre
+P0030,Tosse
+P0031,Febre
+P0031,Dor de cabeça
+P0032,Febre
+P0032,Náuseas
+P0032,Dor muscular
+P0033,Dor de garganta
+P0034,Febre
+P0034,Dor de cabeça
+P0035,Febre
+P0035,Dor de cabeça
+P0035,Dor muscular
+P0036,Tosse
+P0036,Febre
+P0036,Dor de garganta
+P0037,Tosse
+P0037,Febre
+P0037,Dor de garganta
+P0038,Febre
+P0038,Náuseas
+P0038,Dor muscular
+P0039,Febre
+P0039,Dor de cabeça
+P0039,Dor muscular
+P0040,Febre
+P0040,Dor de cabeça
+P0040,Dor muscular
+P0041,Febre
+P0041,Dor muscular
+P0042,Febre
+P0042,Dor de cabeça
+P0042,Dor muscular
+P0043,Diarreia
+P0043,Náuseas
+P0043,Vômito
+P0044,Náuseas
+P0045,Diarreia
+P0045,Náuseas
+P0045,Vômito
+P0046,Febre
+P0046,Náuseas
+P0046,Dor muscular
+P0047,Dor de cabeça
+P0047,Dor muscular
+P0048,Manchas na pele
+P0048,Dor de cabeça
+P0049,Vômito
+P0050,Febre
+P0050,Náuseas
+P0050,Dor muscular
+P0051,Diarreia
+P0051,Náuseas
+P0052,Febre
+P0052,Náuseas
+P0052,Dor muscular
+P0053,Manchas na pele
+P0053,Dor de cabeça
+P0054,Febre
+P0054,Náuseas
+P0054,Dor muscular
+P0055,Febre
+P0055,Dor de cabeça
+P0056,Tosse
+P0056,Dor de garganta
+P0057,Diarreia
+P0057,Náuseas
+P0057,Vômito
+P0058,Tosse
+P0058,Febre
+P0058,Dor de garganta
+P0059,Diarreia
+P0059,Náuseas
+P0059,Vômito
+P0060,Tosse
+P0060,Febre
+P0060,Dor de garganta
+P0061,Manchas na pele
+P0061,Dor de cabeça
+P0062,Febre
+P0062,Náuseas
+P0062,Dor muscular
+P0063,Diarreia
+P0063,Náuseas
+P0063,Vômito
+P0064,Febre
+P0064,Manchas na pele
+P0064,Dor de cabeça
+P0065,Diarreia
+P0065,Náuseas
+P0066,Febre
+P0066,Náuseas
+P0066,Dor muscular
+P0067,Febre
+P0067,Manchas na pele
+P0067,Dor de cabeça
+P0068,Febre
+P0068,Dor de cabeça
+P0069,Tosse
+P0069,Febre
+P0069,Dor de garganta
+P0070,Dor de cabeça
+P0070,Dor muscular
+P0071,Náuseas
+P0071,Vômito
+P0072,Dor de cabeça
+P0072,Dor muscular
+P0073,Vômito
+P0074,Diarreia
+P0074,Náuseas
+P0074,Vômito
+P0075,Febre
+P0075,Náuseas
+P0075,Dor muscular
+P0076,Vômito
+P0077,Tosse
+P0077,Dor de garganta
+P0078,Náuseas
+P0078,Vômito
+P0079,Febre
+P0079,Dor de cabeça
+P0080,Febre
+P0080,Náuseas
+P0080,Dor muscular
+P0081,Febre
+P0081,Náuseas
+P0081,Dor muscular
+P0082,Dor de garganta
+P0083,Febre
+P0083,Náuseas
+P0083,Dor muscular
+P0084,Febre
+P0084,Dor de cabeça
+P0084,Dor muscular
+P0085,Febre
+P0085,Manchas na pele
+P0085,Dor de cabeça
+P0086,Diarreia
+P0086,Náuseas
+P0086,Vômito
+P0087,Febre
+P0088,Febre
+P0089,Dor de cabeça
+P0089,Dor muscular
+P0090,Febre
+P0090,Náuseas
+P0091,Febre
+P0091,Dor de cabeça
+P0091,Dor muscular
+P0092,Febre
+P0092,Dor de cabeça
+P0092,Dor muscular
+P0093,Febre
+P0093,Dor de garganta
+P0094,Diarreia
+P0094,Náuseas
+P0094,Vômito
+P0095,Náuseas
+P0096,Tosse
+P0096,Febre
+P0096,Dor de garganta
+P0097,Febre
+P0097,Dor de cabeça
+P0097,Dor muscular
+P0098,Febre
+P0098,Náuseas
+P0098,Dor muscular
+P0099,Febre
+P0099,Manchas na pele
+P0099,Dor de cabeça
+P0100,Febre
+P0100,Manchas na pele
+P0100,Dor de cabeça
+P0101,Febre
+P0101,Manchas na pele
+P0101,Dor de cabeça
+P0102,Diarreia
+P0102,Náuseas
+P0102,Vômito
+P0103,Diarreia
+P0103,Náuseas
+P0104,Diarreia
+P0104,Náuseas
+P0104,Vômito
+P0105,Diarreia
+P0105,Náuseas
+P0105,Vômito
+P0106,Náuseas
+P0107,Febre
+P0107,Dor de cabeça
+P0107,Dor muscular
+P0108,Febre
+P0108,Dor de cabeça
+P0108,Dor muscular
+P0109,Febre
+P0109,Dor de cabeça
+P0109,Dor muscular
+P0110,Tosse
+P0110,Febre
+P0110,Dor de garganta
+P0111,Diarreia
+P0111,Náuseas
+P0111,Vômito
+P0112,Tosse
+P0112,Febre
+P0112,Dor de garganta
+P0113,Febre
+P0113,Náuseas
+P0113,Dor muscular
+P0114,Febre
+P0114,Dor de cabeça
+P0114,Dor muscular
+P0115,Febre
+P0115,Náuseas
+P0116,Tosse
+P0116,Febre
+P0116,Dor de garganta
+P0117,Febre
+P0117,Dor de cabeça
+P0117,Dor muscular
+P0118,Febre
+P0118,Dor de cabeça
+P0119,Febre
+P0119,Manchas na pele
+P0119,Dor de cabeça
+P0120,Diarreia
+P0120,Vômito
+P0121,Febre
+P0122,Febre
+P0122,Manchas na pele
+P0122,Dor de cabeça
+P0123,Tosse
+P0123,Febre
+P0123,Dor de garganta
+P0124,Diarreia
+P0124,Náuseas
+P0124,Vômito
+P0125,Diarreia
+P0125,Náuseas
+P0125,Vômito
+P0126,Febre
+P0126,Dor de cabeça
+P0126,Dor muscular
+P0127,Febre
+P0127,Náuseas
+P0127,Dor muscular
+P0128,Diarreia
+P0128,Náuseas
+P0128,Vômito
+P0129,Diarreia
+P0129,Náuseas
+P0129,Vômito
+P0130,Manchas na pele
+P0130,Dor de cabeça
+P0131,Febre
+P0131,Dor de cabeça
+P0131,Dor muscular
+P0132,Tosse
+P0132,Febre
+P0132,Dor de garganta
+P0133,Tosse
+P0133,Febre
+P0134,Diarreia
+P0134,Náuseas
+P0134,Vômito
+P0135,Tosse
+P0135,Febre
+P0135,Dor de garganta
+P0136,Febre
+P0136,Dor de cabeça
+P0136,Dor muscular
+P0137,Febre
+P0137,Dor de cabeça
+P0137,Dor muscular
+P0138,Febre
+P0138,Dor de cabeça
+P0138,Dor muscular
+P0139,Dor de cabeça
+P0139,Dor muscular
+P0140,Febre
+P0140,Náuseas
+P0141,Febre
+P0141,Náuseas
+P0141,Dor muscular
+P0142,Diarreia
+P0142,Náuseas
+P0143,Diarreia
+P0143,Náuseas
+P0143,Vômito
+P0144,Febre
+P0144,Dor de cabeça
+P0144,Dor muscular
+P0145,Tosse
+P0145,Febre
+P0145,Dor de garganta
+P0146,Febre
+P0146,Náuseas
+P0146,Dor muscular
+P0147,Diarreia
+P0147,Náuseas
+P0147,Vômito
+P0148,Febre
+P0148,Dor muscular
+P0149,Febre
+P0149,Dor de cabeça
+P0149,Dor muscular
+P0150,Diarreia
+P0150,Vômito
+P0151,Febre
+P0151,Dor de cabeça
+P0152,Febre
+P0152,Dor de garganta
+P0153,Febre
+P0153,Náuseas
+P0153,Dor muscular
+P0154,Febre
+P0154,Manchas na pele
+P0154,Dor de cabeça
+P0155,Diarreia
+P0155,Náuseas
+P0155,Vômito
+P0156,Febre
+P0156,Dor de garganta
+P0157,Febre
+P0157,Dor de cabeça
+P0157,Dor muscular
+P0158,Diarreia
+P0158,Náuseas
+P0158,Vômito
+P0159,Diarreia
+P0159,Náuseas
+P0159,Vômito
+P0160,Febre
+P0160,Manchas na pele
+P0160,Dor de cabeça
+P0161,Tosse
+P0161,Febre
+P0161,Dor de garganta
+P0162,Diarreia
+P0162,Náuseas
+P0163,Febre
+P0163,Manchas na pele
+P0163,Dor de cabeça
+P0164,Febre
+P0164,Dor de cabeça
+P0164,Dor muscular
+P0165,Febre
+P0165,Manchas na pele
+P0166,Diarreia
+P0166,Náuseas
+P0166,Vômito
+P0167,Diarreia
+P0167,Náuseas
+P0167,Vômito
+P0168,Tosse
+P0168,Febre
+P0168,Dor de garganta
+P0169,Diarreia
+P0169,Náuseas
+P0170,Febre
+P0170,Dor de garganta
+P0171,Febre
+P0171,Manchas na pele
+P0171,Dor de cabeça
+P0172,Febre
+P0172,Náuseas
+P0172,Dor muscular
+P0173,Diarreia
+P0173,Náuseas
+P0174,Febre
+P0175,Febre
+P0175,Dor de cabeça
+P0176,Febre
+P0176,Manchas na pele
+P0176,Dor de cabeça
+P0177,Febre
+P0177,Náuseas
+P0177,Dor muscular
+P0178,Febre
+P0178,Dor de garganta
+P0179,Tosse
+P0179,Febre
+P0179,Dor de garganta
+P0180,Tosse
+P0180,Febre
