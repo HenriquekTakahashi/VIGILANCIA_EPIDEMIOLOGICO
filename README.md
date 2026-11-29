@@ -1,5 +1,5 @@
 # Protótipo — Sistema de Vigilância Epidemiológica
-Protótipo demonstrativo com mapa de concentração por locais frequentados, painel lateral e dados sintéticos em CSV.Protótipo demonstrativo com mapa de concentração por locais frequentados, painel lateral e dados sintéticos em CSV.
+Protótipo demonstrativo com mapa de concentração por locais frequentados, painel lateral e dados sintéticos em CSV.
 
 ## O que é?
 Este é o Sistema de Vigilância Epidemiológica, uma plataforma desenvolvida para auxiliar na identificação precoce de possíveis surtos de doenças, utilizando informações de atendimentos de saúde.
