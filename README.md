@@ -32,7 +32,6 @@ Assim, o sistema busca apoiar o trabalho das equipes de vigilância epidemiológ
 - **Relatórios de investigação:** Geração de relatórios contendo dados coletados, pacientes envolvidos, locais relacionados, hipóteses levantadas, procedimentos realizados e conclusões das investigações.
 - **Rastreamento de possíveis conexões epidemiológicas:** Identificação de relações entre pacientes, ambientes compartilhados e regiões geográficas para auxiliar na investigação de possíveis fontes de exposição.
 - **Acompanhamento de investigações:** Histórico de investigações, atualização de status, registro de responsáveis e acompanhamento das medidas adotadas.
-## Futuras melhorias
 
 ## Linguagens e tecnologias
 - **Python**: API e agregação dos dados.
